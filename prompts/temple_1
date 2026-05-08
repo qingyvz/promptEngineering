@@ -1,0 +1,4 @@
+给我讲讲这几个项目LangGraph	有向有环图编排框架	5k+ (独立后)	LangChain 官方出品，解决 Agent “循环”与“状态管理”的工业级方案。
+AutoGen	多智能体对话框架	31k+	微软出品，定义了“对话即通信”的多智能体协作范式。
+MetaGPT	基于 SOP 的多智能体	42k+	引入软件工程标准作业程序（SOP），是解决多智能体幻觉和无序的标杆。
+SWE-agent	软件工程自动化 Agent	13k+	普林斯顿出品，专注于 Agent 与环境（Bash/Python）深度交互的 ACI 设计。深入理解上述四个项目的 State、SOP、ACI 和 Communication Protocol
